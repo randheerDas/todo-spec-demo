@@ -1,0 +1,10 @@
+
+# Local IDE & temporary demo exports
+.idea/
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+demo-walkthrough/
+demo-transcript.md

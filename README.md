@@ -18,6 +18,11 @@ Traditional AI-assisted *"vibe coding"* treats generated source code as the prim
 * **Contract-First Engineering:** Data models (data-model.md), runtime Zod schemas, and TypeScript module interfaces are locked down prior to implementation.
 * **Interlocking Quality Gates & TDD:** Every feature passes through structured validation checkpoints (/speckit.clarify, /speckit.analyze, /speckit.tasks, /speckit.implement) with Test-Driven Development (TDD) enforced upfront—writing failing unit, contract, component, and E2E tests before generating implementation code.
 
+### Watch the Explainer Video
+[![Spec Driven Development for an Agentic engineer](https://youtube.com)](https://www.youtube.com/watch?v=V78uOFljbCo)
+
+> **Video:** [Spec Driven Development for an Agentic engineer](https://www.youtube.com/watch?v=V78uOFljbCo) — Covers the productivity paradox of "vibe coding," executable specifications, the Spec Kit pipeline, and how engineers shift from line-by-line coders to agent orchestrators.
+
 ---
 
 ## 2. How This Application Was Built (Step-by-Step SDD Lifecycle)
@@ -106,4 +111,5 @@ npm run test:coverage
 
 # Run Playwright end-to-end tests across Chromium, Firefox, and WebKit
 npx playwright test
+
 
